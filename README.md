@@ -1,2 +1,2 @@
 ### Home
-![Tampilan Home](tugas/hasil.png)
+![Tampilan Home](tugas/tugas.png)
